@@ -1,1 +1,1 @@
-Welcome to the SRRConverter wiki!
+The Soul Reaver Remaster Converter is a tool designed to convert the various file types of the Soul Reaver 1+2 Remaster into more usable file types. While as of present the only functionality is to extract files, the goal is to eventually be able to import files to the games as well. Check the other pages for information on how to install the program, as well as a feature list
