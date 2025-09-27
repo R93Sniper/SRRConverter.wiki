@@ -8,7 +8,7 @@ Get an [Anaconda Distribution](https://www.anaconda.com/download) for your syste
 This project was built with Python version 3.10.18 and requires it to run. When setting up your environment, ensure that you have Python 3.10.18 installed. If you are using Anaconda, you can specify that version during install. If you are not, you can go to the [Official Python Download Page](https://www.python.org/downloads/) to get 3.10.18 under the "Specific Releases" subsection.
 
 ### Step 3: Install FBX SDK
-To export files to FBX, you need the [Autodesk 2020.3.7 Python FBX SDK](https://aps.autodesk.com/developer/overview/fbx-sdk), which will provide a wheel file (.whl) to install. You can install the whl file with `pip install path\to\your_package.whl` in your environment
+To export files to FBX, you need the Autodesk 2020.3.7 [Python FBX SDK](https://aps.autodesk.com/developer/overview/fbx-sdk) ([Win](https://damassets.autodesk.net/content/dam/autodesk/www/files/fbx202037_fbxpythonsdk_win.exe)) ([Linux](https://damassets.autodesk.net/content/dam/autodesk/www/files/fbx202037_fbxpythonsdk_linux.tar.gz)), which will provide a wheel file (.whl) to install. You can install the whl file with `pip install path\to\your_package.whl` in your environment
 
 
 # Running the program
