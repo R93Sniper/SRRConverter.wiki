@@ -78,7 +78,7 @@ These flags are stored as a single byte in each material entry.
 All these structures are brought together in the material palette. This is an array of materials the game indexes into when drawing a face. This is the full structure found directly after the header. It is fairly simple only containing a count of how many materials can be found, and the materials themselves.
 
 | Offset | Type     | Field name |
-|--------|------|----------|------------|
+|--------|----------------|------------|
 | 0x00   | `uint32` | TextureCount |
 | 0x04   | `MaterialEntry[TextureCount]` | Materials |
 
